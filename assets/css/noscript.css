@@ -1,0 +1,42 @@
+/* Usable mobile navigation, full product/certificate lists, and CT100 gallery when JavaScript is disabled. */
+.menu-toggle,.filter-list,.cert-toolbar,.cert-footer-bar,.cert-nav-btn,.gallery-controls {
+  display: none!important
+}
+
+.cert-stage {
+  overflow-x: auto;
+}
+
+@media(max-width:800px) {
+  .header-inner {
+    height: auto;
+    min-height: 74px;
+    flex-wrap: wrap;
+    padding-block: 12px;
+    gap: 12px
+  }
+
+  .site-nav {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    box-shadow: none;
+    border: 0;
+    gap: 12px 23px
+  }
+
+  .site-nav a {
+    font-size: 12px;
+    padding: 4px 0;
+    border: 0
+  }
+
+  .site-nav a[aria-current]::before {
+    display: none
+  }
+}
